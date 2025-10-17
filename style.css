@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root{
+ --body-bg-color: white;
+ --cursor-color: black;
+ --text-color:black;
+ --anchor-bg-color:black;
+ --achor-color:white;
+ --sun-bg-color: black;
+ --sun-color:white;
+}
+
+.darkmode{
+  --body-bg-color:black;
+  --cursor-color: white;
+ --text-color:white;
+ --anchor-bg-color:white;
+ --achor-color:black;
+ --sun-bg-color: white;
+ --sun-color:black;
+}
+
+
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+ul,ol{
+  list-style:none;
+}
+
+a{
+  text-decoration: none;
+}
+body{
+ font-family: Noto Serif ;
+  background-color: var(--body-bg-color);
+  transition: 0.5s;
+}
+html,body{
+  cursor: none;
+
+}
+
+/* common css ends here */
+
+.cursor{
+  border: 1px solid var(--cursor-color);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-50%,-50%);
+  pointer-events: none;
+
+}
+.smallcursor{
+  background-color:var(--cursor-color);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-50%,-50%);
+  transition: 0.1s;
+  pointer-events: none;
+}
+
+.text{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+margin: auto;
+
+}
+
+.wrapper{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.darkModeBtn{
+  width: 50px;
+  height: 50px;
+  border: none;
+  overflow: hidden;
+  cursor: pointer;
+}
+.darkModeBtn span{
+  width: 100%;
+  height: 100%;
+  display: block;
+  text-align: center;
+  line-height: 50px;
+  font-size: 25px;
+}
+.darkModeBtn span.sun{
+  background-color: var(--sun-bg-color);
+  color: var(--sun-color);
+  transition: 0.45s ease;
+
+}
+
+body.darkmode .darkModeBtn span.sun{
+  margin-top: -50px;
+}
+.darkModeBtn span.moon{
+  background-color:var(--sun-bg-color);
+  color: var(--sun-color);
+
+}
+
+
